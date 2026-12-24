@@ -1,0 +1,14 @@
+name: DevSecOps Lab
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  demo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Run external action
+        uses: ikovalev750-gif/demo-action@v1
