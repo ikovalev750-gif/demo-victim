@@ -11,4 +11,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Run external action
-        uses: ikovalev750-gif/demo-action@v1
+        uses: ikovalev750-gif/demo-action@4b729e1aed19bdb246c882b99587e4554bcd31be
